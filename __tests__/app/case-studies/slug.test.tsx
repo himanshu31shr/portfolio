@@ -48,7 +48,7 @@ const MOCK_STUDY = {
     date: '2026-07-15',
     excerpt: 'A great case study',
     clientRole: 'Consumer credit operations',
-    role: 'Senior Full Stack Engineer',
+    role: 'Senior Software Engineer',
     techStack: ['Node.js', 'React', 'MySQL'],
     metrics: ['40% reduction in manual intervention'],
     readTime: '8 min read',
@@ -67,7 +67,7 @@ const MOCK_OTHER = [
     date: '2026-07-14',
     excerpt: 'Other excerpt',
     clientRole: 'Enterprise procurement',
-    role: 'Senior Full Stack Engineer',
+    role: 'Senior Software Engineer',
     techStack: ['React'],
     metrics: [],
     readTime: '7 min read',
@@ -146,7 +146,7 @@ describe('CaseStudyPage', () => {
     render(await CaseStudyPage({ params: Promise.resolve({ slug: 'credit-ops-automation' }) }))
 
     expect(screen.getByText('8 min read')).toBeInTheDocument()
-    expect(screen.getByText('Senior Full Stack Engineer')).toBeInTheDocument()
+    expect(screen.getByText('Senior Software Engineer')).toBeInTheDocument()
   })
 
   it('renders back to all case studies link', async () => {

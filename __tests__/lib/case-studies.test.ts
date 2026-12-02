@@ -20,7 +20,7 @@ title: "Credit Ops Automation Platform"
 date: "2026-07-15"
 excerpt: "A test excerpt"
 clientRole: "Consumer credit operations"
-role: "Senior Full Stack Engineer"
+role: "Senior Software Engineer"
 techStack: ["Node.js", "React"]
 metrics:
   - "40% reduction in manual intervention"
@@ -55,7 +55,7 @@ title: "Older Study"
 date: "2026-07-13"
 excerpt: "Older excerpt"
 clientRole: "Gaming"
-role: "Senior Full Stack Engineer"
+role: "Senior Software Engineer"
 techStack: ["Node.js"]
 metrics:
   - "Real-time communication"

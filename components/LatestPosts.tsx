@@ -18,7 +18,7 @@ export function LatestPosts() {
     <section id="latest-posts" className="section" aria-labelledby="latest-posts-heading">
       <SectionHeading
         title="Latest Writing"
-        subtitle="Engineering insights from 9+ years of building at scale."
+        subtitle="Field notes from a senior engineer's seat: scale, accessibility, and agentic delivery."
         id="latest-posts-heading"
       />
 
