@@ -18,18 +18,20 @@ const jetbrainsMono = JetBrains_Mono({
   display: 'swap',
 })
 
+const pageDescription = `${personalInfo.name} — ${personalInfo.title}. ${personalInfo.subtitle}`
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://himanshu31shr.github.io/portfolio/'),
   title: {
-    default: `${personalInfo.name} | Senior Full Stack Engineer`,
+    default: `${personalInfo.name} | ${personalInfo.title}`,
     template: `%s | ${personalInfo.name}`,
   },
   alternates: {
     canonical: '/',
   },
-  description: `Portfolio of ${personalInfo.name} — Senior Full Stack Engineer specializing in Node.js, React, TypeScript, AWS, and AI-assisted engineering workflows.`,
+  description: pageDescription,
   keywords: [
-    'Full Stack Engineer',
+    personalInfo.title,
     'Node.js',
     'React',
     'TypeScript',
@@ -47,8 +49,8 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://himanshu31shr.github.io/portfolio/',
     siteName: `${personalInfo.name} Portfolio`,
-    title: `${personalInfo.name} | Senior Full Stack Engineer`,
-    description: `Portfolio of ${personalInfo.name} — Senior Full Stack Engineer with 9+ years of experience.`,
+    title: `${personalInfo.name} | ${personalInfo.title}`,
+    description: pageDescription,
     images: [
       {
         url: '/images/og-image.png',
@@ -60,8 +62,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${personalInfo.name} | Senior Full Stack Engineer`,
-    description: `Portfolio of ${personalInfo.name} — Senior Full Stack Engineer with 9+ years of experience.`,
+    title: `${personalInfo.name} | ${personalInfo.title}`,
+    description: pageDescription,
     images: ['/images/og-image.png'],
   },
   robots: {

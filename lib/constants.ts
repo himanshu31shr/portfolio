@@ -4,8 +4,9 @@
 
 export const personalInfo = {
   name: 'Himanshu Shrivastava',
-  title: 'Senior Full Stack Engineer',
-  subtitle: 'Node.js · React · TypeScript · AWS · Accessibility',
+  title: 'Senior Software Engineer',
+  subtitle:
+    'I build the engineering system around the product, so scale, accessibility, and AI-assisted delivery keep working when I am not in the room.',
   email: 'himanshu31shr@gmail.com',
   phone: '9981809668',
   linkedin: 'https://linkedin.com/in/himanshu31shr',
@@ -13,7 +14,7 @@ export const personalInfo = {
   location: 'India',
   avatar: '/images/avatar.png',
   summary:
-    'Senior Full Stack Engineer and startup technology leader with 9+ years of experience building and scaling fintech, SaaS, and cloud-native platforms. Deep expertise in Node.js, React, TypeScript, Python, AWS, microservices, CI/CD automation, accessibility engineering, and AI-assisted developer workflows. Proven track record of architecting systems that scaled to 1M+ users, improving deployment speed by 50%, driving WCAG 2.1 AA compliance, and applying agentic engineering automation to improve code quality, developer productivity, and operational efficiency.',
+    'Senior Software Engineer with 9+ years of experience shipping full-stack products in Node.js, React, and TypeScript. I started by building systems under tight constraints: migrations, CRMs, and client platforms. As Co-Founder and Head of Engineering at ByajBook, I owned a peer-to-peer lending platform that reached 1M+ users, moving it from a monolith to microservices at 99.9% uptime. At Incubyte I apply the same habits as a senior engineer: WCAG 2.1 AA shifted into lint and review, three client workstreams, and agentic CI that saves 6+ hours per engineer each week.',
 } as const
 
 export interface ExperienceItem {
@@ -35,7 +36,7 @@ export const experience: ExperienceItem[] = [
     endDate: 'present',
     isCurrent: true,
     achievements: [
-      'Lead full-stack development of enterprise applications using React.js, Node.js, and Python, delivering 14+ scalable features across front-end and backend systems for 3 tier-1 client engagements.',
+      'Decided to run front-end and backend as one delivery stream across 3 tier-1 client engagements, shipping 14+ scalable features in React.js, Node.js, and Python.',
       'Spearheaded WCAG 2.1 AA accessibility initiatives across key client projects, authoring 40+ engineering standards and reducing compliance risk by 100% for broader user segments.',
       'Shifted accessibility checks left by independently integrating ESLint accessibility rules and AI-based PR review workflows, cutting production A11y bugs by 45% earlier in the development life-cycle.',
       'Owned on-call responsibilities for production systems and helped the team adopt effective incident handling practices, reducing Mean Time to Resolution (MTTR) by 35%.',
@@ -52,7 +53,7 @@ export const experience: ExperienceItem[] = [
     endDate: '2024-08',
     isCurrent: false,
     achievements: [
-      'Architected a peer-to-peer lending platform serving 1M+ users and led the migration from a monolithic MVP to a microservices architecture using Node.js, Redis, and AWS ECS, achieving 99.9% uptime and reducing infrastructure costs by 35%.',
+      'Decided to leave the monolithic MVP and move a peer-to-peer lending platform serving 1M+ users onto microservices with Node.js, Redis, and AWS ECS, reaching 99.9% uptime and cutting infrastructure costs by 35%.',
       'Built and led a cross-functional team of 8 engineers, QAs, and designers, introducing Agile delivery practices and bi-weekly release cycles that reduced feature time-to-market by 40%.',
       'Implemented CI/CD pipelines in Azure DevOps to automate build, test, and deployment workflows, reducing deployment time by 50% and improving release reliability.',
       'Designed ETL pipelines using Apache Airflow to unify product and application data from operational databases and Mixpanel, deploying Apache Superset dashboards that uncovered $50k+ in optimized transactional leakage.',

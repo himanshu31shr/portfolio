@@ -7,47 +7,11 @@ import { ChevronDown, Download, ExternalLink, BookOpen } from 'lucide-react'
 import { personalInfo, resumeDownloads } from '@/lib/constants'
 import type { PostMeta } from '@/lib/blog'
 
-const ROLES = [
-  'Senior Full Stack Engineer',
-  'Startup Technology Leader',
-  'Cloud Architect',
-  'AI-Assisted Dev Advocate',
-  'WCAG 2.1 AA Champion',
-]
-
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || ''
 
 export function Hero({ latestPost }: { latestPost?: PostMeta | null }) {
-  const [roleIndex, setRoleIndex] = useState(0)
-  const [displayText, setDisplayText] = useState('')
-  const [isDeleting, setIsDeleting] = useState(false)
   const [resumeMenuOpen, setResumeMenuOpen] = useState(false)
   const resumeMenuRef = useRef<HTMLDivElement>(null)
-
-  useEffect(() => {
-    const currentRole = ROLES[roleIndex]
-    let timeout: ReturnType<typeof setTimeout>
-
-    if (!isDeleting && displayText === currentRole) {
-      timeout = setTimeout(() => setIsDeleting(true), 2000)
-    } else if (isDeleting && displayText === '') {
-      timeout = setTimeout(() => {
-        setIsDeleting(false)
-        setRoleIndex((prev) => (prev + 1) % ROLES.length)
-      }, 500)
-    } else {
-      const speed = isDeleting ? 40 : 80
-      timeout = setTimeout(() => {
-        setDisplayText(
-          isDeleting
-            ? currentRole.slice(0, displayText.length - 1)
-            : currentRole.slice(0, displayText.length + 1)
-        )
-      }, speed)
-    }
-
-    return () => clearTimeout(timeout)
-  }, [displayText, isDeleting, roleIndex])
 
   useEffect(() => {
     if (!resumeMenuOpen) return
@@ -113,20 +77,12 @@ export function Hero({ latestPost }: { latestPost?: PostMeta | null }) {
         {personalInfo.name}
       </h1>
 
-      {/* Typewriter role */}
-      <div
-        className="text-text-secondary text-xl md:text-2xl mb-8 h-8 flex items-center"
-        aria-live="polite"
-        aria-label={`Current role: ${displayText}`}
-      >
-        <span>{displayText}</span>
-        <span className="cursor-blink ml-0.5 text-accent-blue" aria-hidden="true">|</span>
-      </div>
+      <p className="text-text-primary text-xl md:text-2xl mb-4 text-center">
+        {personalInfo.title}
+      </p>
 
-      {/* Summary snippet */}
       <p className="text-text-secondary text-center max-w-2xl mb-10 leading-relaxed text-sm md:text-base">
-        9+ years building and scaling fintech &amp; SaaS platforms. Expert in Node.js, React, TypeScript,
-        AWS, and AI-assisted engineering workflows.
+        {personalInfo.subtitle}
       </p>
 
       {/* CTA Buttons */}

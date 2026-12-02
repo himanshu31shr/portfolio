@@ -10,7 +10,7 @@ describe('AuthorCard', () => {
 
   it('renders the author title', () => {
     render(<AuthorCard />)
-    expect(screen.getByText(/senior full stack engineer/i)).toBeInTheDocument()
+    expect(screen.getByText(/senior software engineer/i)).toBeInTheDocument()
   })
 
   it('renders the avatar image', () => {

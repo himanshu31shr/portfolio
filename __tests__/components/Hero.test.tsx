@@ -1,11 +1,9 @@
-import { render, screen, fireEvent, act } from '@testing-library/react'
-import { describe, it, expect, vi, beforeEach } from 'vitest'
+import { render, screen, fireEvent } from '@testing-library/react'
+import { describe, it, expect, vi } from 'vitest'
 import { Hero } from '@/components/Hero'
+import { personalInfo } from '@/lib/constants'
 
 describe('Hero', () => {
-  beforeEach(() => {
-    vi.useFakeTimers()
-  })
 
   it('renders the name', () => {
     render(<Hero />)
@@ -121,12 +119,6 @@ describe('Hero', () => {
     expect(avatar).toBeInTheDocument()
   })
 
-  it('renders aria-live region for typewriter text', () => {
-    render(<Hero />)
-    const typewriterRegion = document.querySelector('[aria-live="polite"]')
-    expect(typewriterRegion).toBeInTheDocument()
-  })
-
   it('scrolls to about section when View My Work is clicked', () => {
     const scrollIntoViewMock = vi.fn()
     const aboutElement = document.createElement('div')
@@ -141,51 +133,15 @@ describe('Hero', () => {
     document.body.removeChild(aboutElement)
   })
 
-  it('renders summary text', () => {
+  it('renders the title and story', () => {
     render(<Hero />)
-    expect(screen.getByText(/9\+ years/i)).toBeInTheDocument()
+    expect(screen.getByText(personalInfo.title)).toBeInTheDocument()
+    expect(screen.getByText(personalInfo.subtitle)).toBeInTheDocument()
   })
 
   it('renders greeting text', () => {
     render(<Hero />)
     expect(screen.getByText(/hello, i'm/i)).toBeInTheDocument()
-  })
-
-  it('updates typewriter text over time', () => {
-    render(<Hero />)
-    
-    // First role is 'Senior Full Stack Engineer' (26 characters)
-    // Advance timers step-by-step to type it
-    for (let i = 0; i < 26; i++) {
-      act(() => {
-        vi.advanceTimersByTime(80)
-      })
-    }
-    expect(screen.getByLabelText('Current role: Senior Full Stack Engineer')).toBeInTheDocument()
-    
-    // Pause of 2000ms at completion
-    act(() => {
-      vi.advanceTimersByTime(2000)
-    })
-    
-    // Deleting starts (40ms per char)
-    for (let i = 0; i < 26; i++) {
-      act(() => {
-        vi.advanceTimersByTime(40)
-      })
-    }
-    expect(screen.getByLabelText('Current role:')).toBeInTheDocument()
-    
-    // Switch to the next role (500ms pause)
-    act(() => {
-      vi.advanceTimersByTime(500)
-    })
-    
-    // Let's type a few chars of next role 'Startup Technology Leader'
-    act(() => {
-      vi.advanceTimersByTime(80)
-    })
-    expect(screen.getByLabelText('Current role: S')).toBeInTheDocument()
   })
 
   it('renders without latest post', () => {

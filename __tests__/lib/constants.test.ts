@@ -37,7 +37,7 @@ describe('personalInfo', () => {
   })
 
   it('has a title', () => {
-    expect(personalInfo.title).toBeTruthy()
+    expect(personalInfo.title).toBe('Senior Software Engineer')
   })
 })
 

@@ -73,7 +73,7 @@ export function About() {
     <section id="about" className="section" aria-labelledby="about-heading">
       <SectionHeading
         title="About Me"
-        subtitle="Engineer, leader, and builder — driven by impact at scale."
+        subtitle={personalInfo.subtitle}
         id="about-heading"
       />
 

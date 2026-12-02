@@ -6,7 +6,7 @@ import { BlogPageClient } from '@/components/BlogPageClient'
 export const metadata: Metadata = {
   title: 'Writing',
   description:
-    'Engineering insights, technical deep-dives, and lessons learned from 9+ years of building at scale. By Himanshu Shrivastava.',
+    "Field notes from a senior engineer's seat on scale, accessibility, and agentic delivery. By Himanshu Shrivastava.",
 }
 
 export default function BlogPage() {
@@ -18,7 +18,7 @@ export default function BlogPage() {
       <div className="section">
         <SectionHeading
           title="Writing"
-          subtitle="Engineering insights from 9+ years of building at scale."
+          subtitle="Field notes from a senior engineer's seat: scale, accessibility, and agentic delivery."
           id="blog-heading"
         />
 

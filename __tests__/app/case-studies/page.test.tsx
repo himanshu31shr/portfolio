@@ -14,7 +14,7 @@ const MOCK_STUDIES = [
     date: '2026-07-15',
     excerpt: 'A test excerpt about credit ops',
     clientRole: 'Consumer credit operations',
-    role: 'Senior Full Stack Engineer',
+    role: 'Senior Software Engineer',
     techStack: ['Node.js', 'React'],
     metrics: ['40% reduction in manual intervention', '60% increase in client handling capacity'],
     readTime: '8 min read',

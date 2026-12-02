@@ -9,7 +9,7 @@ import { ScrollReveal } from '@/components/ScrollReveal'
 export const metadata: Metadata = {
   title: 'Case Studies',
   description:
-    'Anonymized deep-dives into production systems — architecture decisions, trade-offs, and measurable outcomes.',
+    'System changes with a measurable outcome — context, the decision, and what moved.',
 }
 
 export default function CaseStudiesPage() {
@@ -20,7 +20,7 @@ export default function CaseStudiesPage() {
       <div className="section">
         <SectionHeading
           title="Case Studies"
-          subtitle="Anonymized deep-dives into systems I have built — context, architecture, and outcomes."
+          subtitle="System changes with a measurable outcome — context, the decision, and what moved."
           id="case-studies-heading"
         />
 

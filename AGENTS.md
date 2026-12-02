@@ -7,7 +7,7 @@
 
 ## Project Overview
 
-Personal portfolio + blog for **Himanshu Shrivastava**, Senior Full Stack Engineer.
+Personal portfolio + blog for **Himanshu Shrivastava**, Senior Software Engineer.
 - **Live URL**: https://himanshu31shr.github.io/portfolio/
 - **Repo**: https://github.com/himanshu31shr/portfolio
 

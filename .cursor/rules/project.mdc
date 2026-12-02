@@ -5,6 +5,8 @@ alwaysApply: true
 
 # Portfolio: Personal Website for Himanshu Shrivastava
 
+Personal portfolio for **Himanshu Shrivastava**, Senior Software Engineer. Public copy uses that title.
+
 ## Stack
 - **Framework**: Next.js 16 (App Router, `output: 'export'` — static only)
 - **Language**: TypeScript (strict mode)

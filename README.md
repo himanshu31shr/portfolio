@@ -7,7 +7,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Deployed](https://img.shields.io/badge/Deployed-GitHub_Pages-222?style=flat-square&logo=github&logoColor=white)
 
-**Personal portfolio and engineering blog — showcasing 9+ years of full-stack experience.**
+**Personal portfolio and engineering blog for Himanshu Shrivastava, Senior Software Engineer.**
 
 [🔗 Live Site](https://himanshu31shr.github.io/portfolio) · [📝 Blog](https://himanshu31shr.github.io/portfolio/blog) · [📄 Resume](https://himanshu31shr.github.io/portfolio/Himanshu_Shrivastava_Resume.pdf)
 
